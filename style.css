@@ -1,4 +1,5 @@
 *{
+<<<<<<< HEAD
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
@@ -65,3 +66,55 @@ img{
     width: 100%;
     object-fit: cover;
 }
+=======
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+html,body{
+    background-color: lightblue;
+    
+}
+
+.container{
+    background-color: rgb(118, 197, 221);
+    margin-top: 40px;
+    padding: 35px;
+    border-radius: 20px;
+}
+h2{
+    text-align: center;
+    color: darkblue;
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    
+    
+}
+label{
+    font-weight: bold;
+}
+.form-control{
+
+    border-radius:30px;
+}
+.btn-success{
+    width: 100%;
+    
+    border-radius:12px;
+    padding:12px;
+    font-size:20px;
+    font-weight:600;
+    margin-top: 10px;
+}
+.table{
+
+    margin-top:25px;
+    border-radius:15px;
+}
+th{
+    text-align: center;
+}
+>>>>>>> 736b25140b774bd1fec2a0a9b48374f674ba5abc
